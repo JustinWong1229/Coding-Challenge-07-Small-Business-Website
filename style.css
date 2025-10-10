@@ -1,9 +1,10 @@
 :root {
-    --usf-green: #006747;
-    --usf-gold: #FDBB30;
-    --white: #FFFFFF;
+    --usf-green: #0b3d3a;
+    --usf-gold: #062927;
+    --white: #12cedf;
     --text-dark: #333333;
-    --link-hover: #FDBB30;
+    --link-hover: #fca311;
+    --text: #e3f303;
   }
   
   body {
@@ -17,7 +18,7 @@
   
   header {
     background-color: var(--usf-green);
-    color: var(--white);
+    color: var(--text);
     padding: 2rem;
     text-align: center;
   }
@@ -43,7 +44,7 @@
   }
   
   h2 {
-    color: var(--usf-green);
+    color: var(--text);
     border-bottom: 2px solid var(--usf-gold);
     padding-bottom: 0.3rem;
   }
@@ -69,7 +70,7 @@
   
   footer {
     background-color: var(--usf-green);
-    color: var(--white);
+    color: var(--text);
     text-align: center;
     padding: 1rem;
     margin-top: 2rem;
@@ -78,10 +79,24 @@
   .contact-info li {
     margin-bottom: 0.5rem;
   }
-
-  .container {
+.services{
     display: flex;
     justify-content: space-evenly;
-    align-items: flex-end;
+    align-items: stretch;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+  .service {
+   flex: 1;
+   padding: 1.25rem;
+   border-radius: 12px;
+   background-color: #f8fafc;
+   border: 1px;
 
+  }
+  .service:hover {
+    background: #FFFFFF;
+    background-color: #94a3b8;
+    color: var(--link-hover);
+    text-decoration: underline;
   }
